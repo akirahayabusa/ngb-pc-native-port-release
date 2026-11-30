@@ -85,7 +85,7 @@ Ninja Gaiden Black, Hurricane vb-zh-x2.1 · Ninja Gaiden Black, original US rele
 
 ## Download
 
-- [GitHub Releases](https://github.com/akirahayabusa/ngb-pc-native-port-release/releases): download `ngb-hurricane-pc-2.3.0.2-win32.zip`. The zip includes Chinese / English smoothness guides.
+- [GitHub Releases](https://github.com/akirahayabusa/ngb-pc-native-port-release/releases): download `ngb-hurricane-pc-2.3.1-win32.zip`. The zip includes Chinese / English smoothness guides.
 - Quark Netdisk: <https://pan.quark.cn/s/c210df004321>.
 - Project site: <https://akirahayabusa.github.io/ngb-hurricane-patch/>
 
@@ -141,7 +141,7 @@ There is no separate Linux build: the Windows one runs in Wine or Proton.
 | Setup | State |
 |---|---|
 | Standard Wine 10.0 (WineHQ's own packages, Ubuntu 24.04; the author, 2026-11-18, 2.2.36.2 / 2.2.36.3) | Start, the opening movie, the title, the main menu and leaving from the main menu all fine, with no error. Through Wine's own Direct3D translation (wined3d), rendered in software under WSL, so speed was not measured |
-| Batocera (Wine 10, AMD A8-7500 / GT640; one player, 2.2.36.x) | Plays. 2.2.36.2 fixed "not enough free blocks" at every start and the launcher's boxes; **some CG movies stand still with only the subtitles moving - under investigation** (the opening movie plays fine in standard Wine 10) |
+| Batocera v44 (wine-proton; Celeron 1037U + GT730, AMD A8-7500; one player, 2.2.36.x and every version since, 2026-11-30) | The player reports the game fully working: no texture errors, no hangs. An `autorun.cmd` with `CMD="Ninja Gaiden Black.exe"` goes straight into the game (below). The 1037U's HD4000 integrated graphics with `window = 400x300` in `black.ini` runs at 55 fps or more, playable. Earlier, 2.2.36.2 fixed "not enough free blocks" at every start and the launcher's boxes; some CG movies standing still were reported then and not mentioned in this report |
 | Steam Deck, Proton 11.0-2 (a player, 1.1.x) | Ran; two differences between Proton and Windows were fixed then (1.1.3 a "dirty disc" message at start, 1.1.4 a crash after the warning screen); no Deck report on later versions yet |
 
 **Steam Deck**:
@@ -161,7 +161,10 @@ There is no separate Linux build: the Windows one runs in Wine or Proton.
    Without them the game shows what failed and what to install, and exits (from 2.2.36.3).
 2. Run the launcher: `wine "Ninja Gaiden Black&2004 PC Launcher.exe"`, install the game, set things up and play; or run
    `wine "Ninja Gaiden Black.exe"` (Black) or `wine "Ninja Gaiden.exe"` (2004) directly. With Steam, Proton as in steps 2-4 for the Deck works too.
-3. Batocera and similar systems: try another Wine runner, or switch DXVK on or off. DXVK turns Direct3D 9 into Vulkan and is usually
+3. Batocera: put the whole folder in `roms/windows` with a name ending in `.pc`, and an `autorun.cmd` in it with the line
+   `CMD="Ninja Gaiden Black.exe"`: it goes straight into the game (install the game and set it up in the launcher first). A player
+   uses wine-proton. On an old machine (like a Celeron 1037U's HD4000 integrated graphics) a small `window` in `black.ini`, such as
+   `400x300`, ran at 55 fps or more for that player. Batocera and similar systems: also try another Wine runner, or switch DXVK on or off. DXVK turns Direct3D 9 into Vulkan and is usually
    faster than Wine's own translation (not measured by the author); outside Batocera, `winetricks dxvk`.
 
 **Good to know on Linux**:

@@ -84,7 +84,7 @@
 
 ## 下载
 
-- [GitHub Releases](https://github.com/akirahayabusa/ngb-pc-native-port-release/releases)：下载 `ngb-hurricane-pc-2.3.0.2-win32.zip`。压缩包内附中文 / 英文流畅度设置指南。
+- [GitHub Releases](https://github.com/akirahayabusa/ngb-pc-native-port-release/releases)：下载 `ngb-hurricane-pc-2.3.1-win32.zip`。压缩包内附中文 / 英文流畅度设置指南。
 - 夸克网盘：<https://pan.quark.cn/s/c210df004321>。
 - 项目主页：<https://akirahayabusa.github.io/ngb-hurricane-patch/>
 
@@ -140,7 +140,7 @@
 | 环境 | 情况 |
 |---|---|
 | 标准 Wine 10.0（WineHQ 官方包，Ubuntu 24.04；作者 2026-11-18 实测 2.2.36.2 / 2.2.36.3） | 开机、开场动画、标题、主菜单、从主菜单退出都正常，没有任何报错。用的是 Wine 自带的 Direct3D 转换（wined3d），在 WSL 里以软件渲染测试，所以没测速度 |
-| Batocera（Wine 10，AMD A8-7500 / GT640；一位玩家，2.2.36.x） | 能进游戏玩。2.2.36.2 修了每次开机提示“可用区块不足”和启动器方块字；**部分 CG 画面不动、只有字幕在动，仍在排查**（标准 Wine 10 下开场动画正常） |
+| Batocera v44（wine-proton；赛扬 1037U + GT730、AMD A8-7500；一位玩家，2.2.36.x 及之后所有版本，2026-11-30） | 玩家报告游戏完全正常：没有贴图错误，没有死机。用 `autorun.cmd` 写 `CMD="Ninja Gaiden Black.exe"` 可以直接进游戏（见下）。1037U 的 HD4000 集成显卡把 `black.ini` 里的 `window` 设成 `400x300`，可以跑到 55 fps 以上，基本可玩。更早 2.2.36.2 修了每次开机提示“可用区块不足”和启动器方块字；当时报告过部分 CG 画面不动，这次的报告里没有再提到 |
 | Steam Deck，Proton 11.0-2（玩家，1.1.x） | 跑通过，期间修了两处 Proton 与 Windows 的差异（1.1.3 开机报光盘脏污、1.1.4 警告画面后崩溃）；之后的版本还没有 Deck 上的报告 |
 
 **Steam Deck**：
@@ -160,7 +160,10 @@
    缺少时游戏会弹出说明并退出（2.2.36.3 起），说明里写着失败原因和要装什么。
 2. 运行启动器：`wine "Ninja Gaiden Black&2004 PC Launcher.exe"`，安装游戏、调整设置后开始游戏；也可以直接运行 `wine "Ninja Gaiden Black.exe"`（黑之章）或 `wine "Ninja Gaiden.exe"`（2004）。
    有 Steam 的话，也可以按上面 Steam Deck 的第 2–4 步用 Proton。
-3. Batocera 等整合系统：可以换用不同的 Wine 运行器，或切换 DXVK 开关试试。DXVK 把 Direct3D 9 转成 Vulkan，通常比 Wine 自带的
+3. Batocera：把整个文件夹放进 `roms/windows`，文件夹名以 `.pc` 结尾，在里面放一个 `autorun.cmd`，写一行
+   `CMD="Ninja Gaiden Black.exe"`，就会直接进游戏（先在启动器里装好游戏、调好设置）。玩家实测 wine-proton 可用。
+   老电脑（如赛扬 1037U 的 HD4000 集成显卡）可以在 `black.ini` 里把 `window` 设成 `400x300` 这样的小尺寸，玩家实测 55 fps 以上。
+   Batocera 等整合系统也可以换用不同的 Wine 运行器，或切换 DXVK 开关试试。DXVK 把 Direct3D 9 转成 Vulkan，通常比 Wine 自带的
    转换快（作者没有对比测过）；不用 Batocera 时可以 `winetricks dxvk`。
 
 **Linux 下要知道的几件事**：
