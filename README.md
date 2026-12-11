@@ -2,14 +2,14 @@
 
 # 忍者龙剑传 黑之章 / 忍者龙剑传（2004）· PC 原生移植
 
-《忍者龙剑传 黑之章》（初代 Xbox）的非官方 Windows 原生移植。支持这四种光盘镜像：
+《忍者龙剑传 黑之章》与《忍者龙剑传》（2004）（初代 Xbox）的非官方 Windows 原生移植。支持这些光盘镜像：
 
-- 美版原版 NINJA GAIDEN BLACK（英文）
-- 基本版 va-zh-x2（中英）
-- 飓风版 vb-zh-x2.1（中英）
-- 飓风版 vb-jp-x2.1（日英）
+- 黑之章：美版原版 NINJA GAIDEN BLACK（英文）、日韩版原版、欧版原版（英法德西意五种语言）
+- 黑之章：基本版 va-zh-x2（中英）、飓风版 vb-zh-x2.1（中英）、飓风版 vb-jp-x2.1（日英）
+- 2004：美版光盘、欧版光盘（联网时和原机一样自动更新到 1.14.05）、日版店头体验版（一关，没有联网和存档）
 
-2.0.0 起也支持初代《忍者龙剑传》（2004，美版光盘）和它的飓风包：启动器左上角切换到「2004」。装上飓风包可以联网（Insignia）打忍者大师锦标赛，「NEW NOTICE!」能下载通知等内容；不想要的内容可以在启动器里卸载。
+2004 在启动器左上角切换到「2004」。装上飓风包可以联网（Insignia）打忍者大师锦标赛，「NEW NOTICE!」能下载通知等内容；
+飓风包的第一版、第二版安装包都能用，第二版的镜像（「Ninja Gaiden UPD&DLC」）不用解压直接选。不想要的内容可以在启动器里卸载。
 
 这个仓库只用来发布程序；源码（GPL-2.0）在 [ngb-pc-native-port](https://github.com/akirahayabusa/ngb-pc-native-port)。
 
@@ -84,7 +84,7 @@
 
 ## 下载
 
-- [GitHub Releases](https://github.com/akirahayabusa/ngb-pc-native-port-release/releases)：下载 `ngb-hurricane-pc-3.0.0t-win32.zip`。压缩包内附中文 / 英文流畅度设置指南。
+- [GitHub Releases](https://github.com/akirahayabusa/ngb-pc-native-port-release/releases)：下载 `ngb-hurricane-pc-3.0.0-win32.zip`。压缩包内附中文 / 英文流畅度设置指南。
 - 夸克网盘：<https://pan.quark.cn/s/c210df004321>。
 - 项目主页：<https://akirahayabusa.github.io/ngb-hurricane-patch/>
 
@@ -105,7 +105,7 @@
 ## 怎么玩
 
 1. 下载压缩包，解压到任意位置。
-2. 打开 `NGB-Hurricane\Ninja Gaiden Black&2004 PC Launcher.exe`，在「安装」页选择你自己的游戏镜像（`.iso`，上面四种之一）安装。玩 2004 先在左上角切换到「2004」，再选 2004 的镜像；飓风包在同一页下面安装。
+2. 打开 `NGB-Hurricane\Ninja Gaiden Black&2004 PC Launcher.exe`，在「安装」页选择你自己的游戏镜像（`.iso`，上面列出的之一）安装。玩 2004 先在左上角切换到「2004」，再选 2004 的镜像；飓风包在同一页下面安装。
 3. 回到「开始游戏」页开始。装好后也可以直接双击 `Ninja Gaiden Black.exe`（黑之章）或 `Ninja Gaiden.exe`（2004）。
 
 从 2.2.36.3 或更早的版本升级：启动器改名为 `Ninja Gaiden Black&2004 PC Launcher.exe`，游戏程序分成 `Ninja Gaiden Black.exe`（黑之章）和 `Ninja Gaiden.exe`（2004）。覆盖解压后可以删掉旧的 `Ninja Gaiden Black Any.exe` 和 `Ninja Gaiden Black Any Launcher.exe`；桌面快捷方式和 Steam 里添加的非 Steam 游戏要改成指向新的启动器。存档、设置不受影响；显卡首选项由启动器从旧程序带到新程序上。联网时 Windows 防火墙可能会为新程序再询问一次。

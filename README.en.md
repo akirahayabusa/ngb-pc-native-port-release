@@ -2,14 +2,15 @@
 
 # Ninja Gaiden Black / Ninja Gaiden (2004) · native PC port
 
-An unofficial native Windows port of Ninja Gaiden Black (original Xbox). Four disc images are supported:
+An unofficial native Windows port of Ninja Gaiden Black and Ninja Gaiden (2004) (original Xbox). These disc images are supported:
 
-- the original US release NINJA GAIDEN BLACK (English)
-- the basic edition va-zh-x2 (Chinese / English)
-- the Hurricane edition vb-zh-x2.1 (Chinese / English)
-- the Hurricane edition vb-jp-x2.1 (Japanese / English)
+- Black: the original US release NINJA GAIDEN BLACK (English), the Japan / Korea release, the European release (English, French, German, Spanish, Italian)
+- Black: the basic edition va-zh-x2 (Chinese / English), the Hurricane editions vb-zh-x2.1 (Chinese / English) and vb-jp-x2.1 (Japanese / English)
+- 2004: the US disc, the European disc (it updates itself to 1.14.05 online, as on the console), the Japanese shop demo (one stage, no online play or saves)
 
-From 2.0.0 it also runs the first Ninja Gaiden (2004, the US disc) with its Hurricane Packs: switch the launcher to "2004" at the top left. With the packs, the Master Ninja Tournament plays online (Insignia) and "NEW NOTICE!" downloads notices and other content; content you do not want uninstalls in the launcher.
+For 2004, switch the launcher to "2004" at the top left. With the Hurricane Packs, the Master Ninja Tournament plays online (Insignia) and
+"NEW NOTICE!" downloads notices and other content; both the first and the second packs installer work, and the second one's image
+("Ninja Gaiden UPD&DLC") is picked as it is, no extracting. Content you do not want uninstalls in the launcher.
 
 This repository only publishes the program; the source code (GPL-2.0) is in [ngb-pc-native-port](https://github.com/akirahayabusa/ngb-pc-native-port).
 
@@ -85,7 +86,7 @@ Ninja Gaiden Black, Hurricane vb-zh-x2.1 · Ninja Gaiden Black, original US rele
 
 ## Download
 
-- [GitHub Releases](https://github.com/akirahayabusa/ngb-pc-native-port-release/releases): download `ngb-hurricane-pc-3.0.0t-win32.zip`. The zip includes Chinese / English smoothness guides.
+- [GitHub Releases](https://github.com/akirahayabusa/ngb-pc-native-port-release/releases): download `ngb-hurricane-pc-3.0.0-win32.zip`. The zip includes Chinese / English smoothness guides.
 - Quark Netdisk: <https://pan.quark.cn/s/c210df004321>.
 - Project site: <https://akirahayabusa.github.io/ngb-hurricane-patch/>
 
@@ -106,7 +107,7 @@ The x86 code in the original `default.xbe` runs unchanged on the PC's CPU. The X
 ## To play
 
 1. Download the zip and extract it anywhere.
-2. Open `NGB-Hurricane\Ninja Gaiden Black&2004 PC Launcher.exe` and install your own game image (`.iso`, one of the four above) on the Install page. For 2004, switch to "2004" at the top left first and choose the 2004 image; the Hurricane Packs install further down the same page.
+2. Open `NGB-Hurricane\Ninja Gaiden Black&2004 PC Launcher.exe` and install your own game image (`.iso`, one of those listed above) on the Install page. For 2004, switch to "2004" at the top left first and choose the 2004 image; the Hurricane Packs install further down the same page.
 3. Start from the Play page. Once installed, you can also double-click `Ninja Gaiden Black.exe` (Black) or `Ninja Gaiden.exe` (2004).
 
 Upgrading from 2.2.36.3 or earlier: the launcher is now `Ninja Gaiden Black&2004 PC Launcher.exe` and the game program is two, `Ninja Gaiden Black.exe` (Black) and `Ninja Gaiden.exe` (2004). After extracting over the old folder you can delete the old `Ninja Gaiden Black Any.exe` and `Ninja Gaiden Black Any Launcher.exe`; point desktop shortcuts and non-Steam games in Steam at the new launcher. Saves and settings are kept; the launcher carries the graphics preference over from the old program. Windows Firewall may ask once more for the new programs when you play online.
