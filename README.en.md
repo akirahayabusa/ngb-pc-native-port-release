@@ -1,5 +1,9 @@
 [简体中文](README.md) | **English**
 
+> **New versions are at [XBOX OG NINJA×DOA PC Launcher](https://github.com/akirahayabusa/xbox-og-ninja-x-doa-pc-launcher-release/releases/latest).**
+> The Ninja Gaiden port and the Dead or Alive port are now one launcher, and all updates are released there (version numbers start again at 1.0.0).
+> The new launcher's Install page moves the settings, saves and installed games over from a 3.0.0 folder. The old versions here stay available.
+
 # Ninja Gaiden Black / Ninja Gaiden (2004) · native PC port
 
 An unofficial native Windows port of Ninja Gaiden Black and Ninja Gaiden (2004) (original Xbox). These disc images are supported:

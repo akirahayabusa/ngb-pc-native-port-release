@@ -1,5 +1,9 @@
 **简体中文** | [English](README.en.md)
 
+> **新版本在 [XBOX OG NINJA×DOA PC Launcher](https://github.com/akirahayabusa/xbox-og-ninja-x-doa-pc-launcher-release/releases/latest)。**
+> 忍者龙剑传移植已和死或生移植合成一个启动器，以后的更新都发在那里（版本号从 1.0.0 重新开始）。
+> 新启动器的「安装」页可以从这里 3.0.0 的文件夹迁移设定、存档和已装的游戏。这里的旧版本仍可下载。
+
 # 忍者龙剑传 黑之章 / 忍者龙剑传（2004）· PC 原生移植
 
 《忍者龙剑传 黑之章》与《忍者龙剑传》（2004）（初代 Xbox）的非官方 Windows 原生移植。支持这些光盘镜像：
